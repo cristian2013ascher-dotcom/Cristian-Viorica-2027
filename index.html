@@ -1,1 +1,312 @@
-https://cristian2013ascher-dotcom.github.io/Cristian-Viorica-2027/?utm_source=chatgpt.com
+ 
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cristian & Viorica - 2027</title>
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;
+background:linear-gradient(135deg,#170e10,#49272e,#170e10);
+color:#f7e5c4;
+font-family:Georgia,serif;
+text-align:center;
+}
+.invitation{
+max-width:650px;
+margin:20px auto;
+padding:45px 20px;
+border:2px solid #c9a66b;
+border-radius:20px;
+animation:appear 2s ease;
+}
+h1{
+font-size:48px;
+font-style:italic;
+font-weight:normal;
+color:#eacb8c;
+}
+h2{font-weight:normal}
+p{font-size:19px;line-height:1.7}
+.heart{
+font-size:45px;
+color:#eacb8c;
+animation:beat 1.5s infinite;
+}
+.date{
+font-size:30px;
+letter-spacing:4px;
+}
+.line{
+width:70%;
+height:1px;
+background:#c9a66b;
+margin:30px auto;
+}
+#countdown{
+font-size:22px;
+line-height:1.8;
+color:#fff0d0;
+}
+button{
+background:#d4b477;
+color:#29191c;
+padding:16px 25px;
+border:0;
+border-radius:30px;
+font-size:17px;
+margin:10px;
+cursor:pointer;
+}
+@keyframes beat{
+50%{transform:scale(1.2)}
+}
+@keyframes appear{
+from{opacity:0;transform:translateY(25px)}
+to{opacity:1;transform:translateY(0)}
+}
+</style>
+</head>
+<body>
+<div class="invitation">
+
+<div class="heart">&#10084;</div>
+
+<p>O poveste de iubire scrisă în timp</p>
+
+<h1>Cristian<br>&<br>Viorica</h1>
+
+<div class="line"></div>
+
+<p>Unele povești de iubire nu se măsoară în zile, ci în ani, amintiri și clipe trăite împreună.</p>
+
+<p>Povestea noastră a început acum 30 de ani, în anii adolescenței, iar în 2012 destinul ne-a unit într-o familie.</p>
+
+<p>Astăzi, după atâția ani de iubire, vă invităm să fiți alături de noi într-o zi de neuitat.</p>
+
+<div class="line"></div>
+
+<h2>Vă invităm la nunta noastră</h2>
+
+<div class="date">29.07.2027</div>
+
+<p>Joi</p>
+
+<div class="line"></div>
+
+<h2>Alături de nașii noștri</h2>
+
+<h1 style="font-size:32px">Angelo & Carmen</h1>
+
+<div class="line"></div>
+
+<h2>Ceremonia religioasă</h2>
+<p>Ora 14:00<br>Biserica Sfântul Gheorghe</p>
+
+<h2>Petrecerea</h2>
+<p>Ora 18:00<br>Restaurant Class</p>
+
+<div class="line"></div>
+
+<h2>Până la ziua cea mare</h2>
+
+<div id="countdown"></div>
+
+<div class="line"></div>
+
+<p>Prezența voastră va transforma această zi într-o amintire pentru totdeauna.</p>
+
+<button onclick="confirmare()">Confirmă prezența</button>
+
+<p>Cu drag și iubire,</p>
+
+<h1 style="font-size:35px">Cristian & Viorica</h1>
+
+<div class="heart">&#10084;</div>
+
+</div>
+
+<script>
+function countdown(){
+const date=new Date("2027-07-29T14:00:00+03:00").getTime();
+const now=new Date().getTime();
+const d=date-now;
+if(d<=0){
+document.getElementById("countdown").innerHTML="A sosit ziua cea mare!";
+return;
+}
+const days=Math.floor(d/86400000);
+const hours=Math.floor(d/3600000)%24;
+const minutes=Math.floor(d/60000)%60;
+const seconds=Math.floor(d/1000)%60;
+document.getElementById("countdown").innerHTML=
+days+" zile<br>"+hours+" ore • "+minutes+" min • "+seconds+" sec";
+}
+countdown();
+setInterval(countdown,1000);
+
+function confirmare(){
+const mesaj="Confirm cu drag prezența la nunta lui Cristian și Viorica, pe 29.07.2027!";
+window.location.href="https://wa.me/?text="+encodeURIComponent(mesaj);
+}
+</script>
+</body>
+</html>
+ 
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cristian & Viorica - 2027</title>
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;
+background:linear-gradient(135deg,#170e10,#49272e,#170e10);
+color:#f7e5c4;
+font-family:Georgia,serif;
+text-align:center;
+}
+.invitation{
+max-width:650px;
+margin:20px auto;
+padding:45px 20px;
+border:2px solid #c9a66b;
+border-radius:20px;
+animation:appear 2s ease;
+}
+h1{
+font-size:48px;
+font-style:italic;
+font-weight:normal;
+color:#eacb8c;
+}
+h2{font-weight:normal}
+p{font-size:19px;line-height:1.7}
+.heart{
+font-size:45px;
+color:#eacb8c;
+animation:beat 1.5s infinite;
+}
+.date{
+font-size:30px;
+letter-spacing:4px;
+}
+.line{
+width:70%;
+height:1px;
+background:#c9a66b;
+margin:30px auto;
+}
+#countdown{
+font-size:22px;
+line-height:1.8;
+color:#fff0d0;
+}
+button{
+background:#d4b477;
+color:#29191c;
+padding:16px 25px;
+border:0;
+border-radius:30px;
+font-size:17px;
+margin:10px;
+cursor:pointer;
+}
+@keyframes beat{
+50%{transform:scale(1.2)}
+}
+@keyframes appear{
+from{opacity:0;transform:translateY(25px)}
+to{opacity:1;transform:translateY(0)}
+}
+</style>
+</head>
+<body>
+<div class="invitation">
+
+<div class="heart">&#10084;</div>
+
+<p>O poveste de iubire scrisă în timp</p>
+
+<h1>Cristian<br>&<br>Viorica</h1>
+
+<div class="line"></div>
+
+<p>Unele povești de iubire nu se măsoară în zile, ci în ani, amintiri și clipe trăite împreună.</p>
+
+<p>Povestea noastră a început acum 30 de ani, în anii adolescenței, iar în 2012 destinul ne-a unit într-o familie.</p>
+
+<p>Astăzi, după atâția ani de iubire, vă invităm să fiți alături de noi într-o zi de neuitat.</p>
+
+<div class="line"></div>
+
+<h2>Vă invităm la nunta noastră</h2>
+
+<div class="date">29.07.2027</div>
+
+<p>Joi</p>
+
+<div class="line"></div>
+
+<h2>Alături de nașii noștri</h2>
+
+<h1 style="font-size:32px">Angelo & Carmen</h1>
+
+<div class="line"></div>
+
+<h2>Ceremonia religioasă</h2>
+<p>Ora 14:00<br>Biserica Sfântul Gheorghe</p>
+
+<h2>Petrecerea</h2>
+<p>Ora 18:00<br>Restaurant Class</p>
+
+<div class="line"></div>
+
+<h2>Până la ziua cea mare</h2>
+
+<div id="countdown"></div>
+
+<div class="line"></div>
+
+<p>Prezența voastră va transforma această zi într-o amintire pentru totdeauna.</p>
+
+<button onclick="confirmare()">Confirmă prezența</button>
+
+<p>Cu drag și iubire,</p>
+
+<h1 style="font-size:35px">Cristian & Viorica</h1>
+
+<div class="heart">&#10084;</div>
+
+</div>
+
+<script>
+function countdown(){
+const date=new Date("2027-07-29T14:00:00+03:00").getTime();
+const now=new Date().getTime();
+const d=date-now;
+if(d<=0){
+document.getElementById("countdown").innerHTML="A sosit ziua cea mare!";
+return;
+}
+const days=Math.floor(d/86400000);
+const hours=Math.floor(d/3600000)%24;
+const minutes=Math.floor(d/60000)%60;
+const seconds=Math.floor(d/1000)%60;
+document.getElementById("countdown").innerHTML=
+days+" zile<br>"+hours+" ore • "+minutes+" min • "+seconds+" sec";
+}
+countdown();
+setInterval(countdown,1000);
+
+function confirmare(){
+const mesaj="Confirm cu drag prezența la nunta lui Cristian și Viorica, pe 29.07.2027!";
+window.location.href="https://wa.me/?text="+encodeURIComponent(mesaj);
+}
+</script>
+</body>
+</html>
